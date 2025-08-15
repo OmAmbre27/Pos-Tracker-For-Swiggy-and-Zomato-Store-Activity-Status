@@ -1,0 +1,14 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Local environment and credentials
+.env
+service_account.json
+
+# Logs
+logs/
+*.log 
